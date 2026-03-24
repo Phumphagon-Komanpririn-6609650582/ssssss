@@ -1,0 +1,128 @@
+<htmL>
+    <head>
+        <title>Responsive Web</title>
+        <style>
+        .Data{
+            display: flex;
+            width: 100%;
+        }
+
+        .Para{
+            border: 2px black solid;
+            flex: 1; 
+            padding: 20px;
+            min-width: 0;
+        }
+
+        .Para p{
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        @media screen and (min-width: 700px) {
+                .Data{
+                display: flex;
+                width: 100%;
+            }
+
+            .Para{
+                border: 2px black solid;
+                flex: 1; 
+                padding: 20px;
+                min-width: 0;
+            }
+
+            .Para p{
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: red;
+                font-size: 30px;
+            }
+        }
+
+        @media screen and (max-width: 500px) {
+                .Data{
+                display: flex;
+                width: 100%;
+            }
+
+            .Para{
+                border: 2px black solid;
+                flex: 1; 
+                padding: 20px;
+                min-width: 0;
+            }
+            .Para:nth-child(2),
+            .Para:nth-child(4){
+                display: none;
+            }
+
+            .Para p{
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: red;
+                font-size: 30px;
+            }
+         }
+
+            @media print {
+            .Data{
+                display: flex;
+                flex-direction: column;
+                flex-wrap: wrap;
+                width: 100%;
+            }
+           
+         }
+        </style>
+    </head>
+    <body>
+        <div class="Data">
+            <div class="Para">
+                <h1>Paragraph I</h1>
+                <p>Thammasat is Thailand's second oldest university. Officially established to
+                be the national university of Thailand on 27 June 1934, it was named by its
+                founder, Pridi Banomyong, the University of Moral and Political Sciences
+                (Thai: มหาวิทยาลัยวิชาธรรมศาสตร์และการเมือง; RTGS: Mahawitthayalai Wicha Thammasat Lae
+                Kanmueang). It began as an open university, with 7,094 students studying law
+                and politics in its first year.
+                </p>
+            </div>
+
+            <div class="Para">
+                <h1>Paragraph II</h1>
+                <p>In 1960, the university ended its free-entry policy and became the first in
+                Thailand to require passing national entrance examinations for admission.
+                Thammasat today offers more than 240 academic programmes in 33 different
+                faculties and colleges on four campuses. Over the 80 years since its
+                foundation, Thammasat University has evolved from an open university for law
+                and politics to an international university offering all levels of academic
+                degrees in many fields and disciplines. It has graduated more than 300,000
+                undergraduate and graduate students. The university's alumni have included
+                some of Thailand's prime ministers, leading politicians, governmental
+                figures, Bank of Thailand governors, and jurists.[7]</p>
+            </div>
+
+            <div class="Para">
+                <h1>Paragraph III</h1>
+                <p>มหาวิทยาลัยธรรมศาสตร์ (มธ.; อังกฤษ: Thammasat University; TU) เป็นมหาวิทยาลัยแห่งที่สองของประเทศไทย ก่อตั้งในชื่อ มหาวิทยาลัย
+                วิชาธรรมศาสตร์และการเมือง (มธก.; อังกฤษ: The University of Moral and Political Sciences; UMPS)
+                เมื่อวันที่ 27 มิถุนายน พ.ศ. 2477 โดยมีจุดประสงค์เพื่อเป็นตลาดวิชา เพื่อการศึกษาด้านกฎหมายและการเมือง รวมถึงเศรษฐศาสตร์และพาณิชยศาสตร์ ส าหรับ
+                ประชาชนทั่วไป โดยมีรากฐานเดิมมาจาก "โรงเรียนกฎหมาย กระทรวงยุติธรรม" ที่จัดตั้งขึ้นตั้งแต่ พ.ศ. 2440 ต่อมาใน พ.ศ. 2495 รัฐบาลจึงได้เปลี่ยนเป็นชื่อปัจจุบัน
+                นับเป็นมหาวิทยาลัยที่มีอายุเป็นอันดับ 2 ของประเทศไทย และมีประวัติศาสตร์ผูกพันกับพัฒนาการทางการเมือง และความเป็นไปของชาติ ตลอดจนเรื่องของรัฐธรรมนูญ
+                และประชาธิปไตย[5] โดยเฉพาะอย่างยิ่งในเหตุการณ์ 14 ตุลา และ เหตุการณ์ 6 ตุลา[6]</p>
+            </div>
+
+            <div class="Para">
+                <h1>Paragraph IV</h1>
+                <p>ปัจจุบันมหาวิทยาลัยธรรมศาสตร์จัดการศึกษาครอบคลุมทางด้านสังคมศาสตร์ มนุษยศาสตร์ วิทยาศาสตร์ เทคโนโลยี และวิทยาศาสตร์สุขภาพ ประกอบไปด้วย 19 คณะ 4
+                วิทยาลัย 1 สถาบัน 1 ส านักวิชา จ านวนหลักสูตรทุกระดับจ านวนทั้งสิ้น 297 หลักสูตร เป็นระดับปริญญาตรี 139 หลักสูตร ประกาศนียบัตรบัณฑิต 6 หลักสูตร ปริญญาตรี
+                ควบปริญญาโท 4 หลักสูตร ปริญญาโท 118 หลักสูตร และปริญญาเอก 34 หลักสูตร จัดการศึกษาทั้งภาคกลางวันและภาคค ่า (ข้อมูล พ.ศ. 2557–2558[9]) นอกจากนี้ได้รับ
+                เลือกให้เป็น 1 ใน 9 มหาวิทยาลัยวิจัยแห่งชาติจากกระทรวงศึกษาธิการใน พ.ศ. 2552 อีกด้วย</p>
+            </div>
+        </div>
+    </body>
+</htmL>
